@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+title: TDA-NET
+subtitle: Topological Methods for Infrastructure Resilience
+abstract: Persistent homology analysis framework for identifying structural keystones in power grid networks through Vietoris-Rips complex filtration and Betti number evolution under progressive edge failure.
+authors:
+  - family-names: Stevens
+    given-names: Aaron A.
+    affiliation: Chaos Driven Technologies
+    email: contact@chaosdriven.tech
+repository-code: https://github.com/chaosdriven/tda-net
+url: https://chaosdriven.tech
+license: MIT
+version: 1.0.0
+date-released: "2026-04-09"
+keywords:
+  - persistent homology
+  - topological data analysis
+  - power grid resilience
+  - network analysis
+  - infrastructure vulnerability
+  - Betti numbers
+  - Vietoris-Rips complex
+references:
+  - type: article
+    authors:
+      - family-names: Stevens
+        given-names: Aaron A.
+    title: "The Invisible Topology of Failure: Persistent Homology Reveals Critical Vulnerabilities Invisible to Flow-Based Network Analysis"
+    journal: "arXiv"
+    year: 2026
+    month: 4
+    notes: "Submitted to arXiv:math.AT, cs.SI"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Stevens
+      given-names: Aaron A.
+  title: "The Invisible Topology of Failure: Persistent Homology Reveals Critical Vulnerabilities Invisible to Flow-Based Network Analysis"
+  journal: "arXiv"
+  year: 2026
